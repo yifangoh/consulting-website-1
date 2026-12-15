@@ -1,11 +1,14 @@
 :root {
-  --navy: #24324A;
-  --navy-dark: #111A2B;
-  --grey-bg: #F5F3F0;
-  --grey-band: #EAE6E1;
-  --grey-line: #D9D3CC;
-  --grey-text: #5C5751;
-  --accent: #9C5424;
+  color-scheme: dark;
+  --navy: #E9E6E1;
+  --navy-dark: #FFFFFF;
+  --grey-bg: #0E1624;
+  --grey-band: #131D2E;
+  --grey-line: #2A364C;
+  --grey-text: #A9B0BC;
+  --card: #1A2538;
+  --band-accent: #1B2940;
+  --accent: #A85A27;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -65,7 +68,7 @@ a:hover { color: var(--navy-dark); }
   gap: 32px;
 }
 .card {
-  background: #FFFFFF;
+  background: var(--card);
   border: 1px solid var(--grey-line);
   border-radius: 6px;
   padding: 40px 32px;
@@ -76,7 +79,7 @@ a:hover { color: var(--navy-dark); }
 .card h3 { font-size: 21px; line-height: 1.35; }
 .card p { color: var(--grey-text); }
 
-.testimonial { background: var(--navy); color: #F4F2EF; }
+.testimonial { background: var(--band-accent); color: #F4F2EF; }
 .testimonial figure {
   max-width: 820px;
   margin: 0 auto;
@@ -89,7 +92,7 @@ a:hover { color: var(--navy-dark); }
 }
 .rule { width: 48px; height: 3px; background: var(--accent); }
 .testimonial blockquote { font-size: 28px; line-height: 1.5; text-wrap: balance; }
-.testimonial figcaption { font-size: 15px; color: #C9C4BD; }
+.testimonial figcaption { font-size: 15px; color: #B4B9C3; }
 
 .contact { padding-block: 112px 48px; display: flex; flex-direction: column; gap: 72px; }
 .contact-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
